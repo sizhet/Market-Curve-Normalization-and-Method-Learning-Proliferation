@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: "If you use this research repository, please cite it using the metadata below."
+title: "Market Curve Normalization and Method Learning Proliferation (MCN-MLP)"
+type: dataset
+authors:
+  - family-names: Tan
+    given-names: Sizhe
+version: "0.1.0"
+repository-code: "https://github.com/sizhet/Market-Curve-Normalization-and-Method-Learning-Proliferation"
+url: "https://github.com/sizhet/Market-Curve-Normalization-and-Method-Learning-Proliferation"
+abstract: >-
+  From Bottom-Up Structural Composition and Growing Control Intelligence to
+  Endogenous Method Learning Proliferation. MCN-MLP is a specification-first
+  research repository investigating the joint learning of representative CCC
+  curves and normalization methods, independent X-Y framing with explicit
+  coupling and information preservation, elementary CCC composition,
+  multi-granularity structural organization, and online in-situ growth.
+  It extends these computational foundations through hierarchical Control CCC,
+  control closure, Internal Residual and Directional Intelligence (RDI),
+  diagnostic method learning, and dependency-aware localized evolution.
+  The repository proposes a bounded framework for endogenous method learning
+  proliferation, qualified method acquisition, operational reuse, and LLM-SI
+  integration. Learning capability reinforcement remains a testable research
+  hypothesis requiring independent comparative validation. The initial version
+  provides conceptual papers, specifications, synthetic reference experiments,
+  counterexamples, research governance records, and a collective learning relay
+  roadmap; it does not establish production readiness, trading profitability,
+  autonomous intelligence proliferation, or artificial superintelligence.
+keywords:
+  - Structural Intelligence
+  - Market Curve Normalization
+  - CCC Encoding
+  - Bottom-Up Structural Composition
+  - Multi-Granularity Learning
+  - Differential Trees
+  - Online In-Situ Growth
+  - Control CCC
+  - Control Closure
+  - Residual and Directional Intelligence
+  - Method Learning
+  - Endogenous Method Learning Proliferation
+  - Learning Capability Reinforcement
+  - LLM-SI Integration
+  - Language Scaling
+  - Collective Learning Relay
+# Add date-released and doi after the release and archival DOI are confirmed.
+# Add license only after confirming the repository LICENSE file.
+# Confirm author metadata with the maintainer before publication.

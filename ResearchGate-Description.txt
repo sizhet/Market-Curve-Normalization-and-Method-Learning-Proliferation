@@ -1,0 +1,25 @@
+Market Curve Normalization and Method Learning Proliferation (MCN-MLP)
+
+From Bottom-Up Structural Composition and Growing Control Intelligence to Endogenous Method Learning Proliferation
+
+Version 0.1.0 — Specification-First Research Release
+
+Market curve normalization is often treated as a predefined transformation of time and value coordinates. MCN-MLP investigates a broader question: can an intelligent system learn not only normalized structural representations of curves, but also the methods that generate, select, qualify, and evolve those representations?
+
+The research begins with seed curve populations and the joint learning of common CCC curve representations and their generation methods. Independent but potentially coupled X–Y framing, information preservation, elementary CCC representations, structural sentences, and bottom-up composition provide the computational foundation. Multi-granularity differential organization supports inter-curve learning and normalization method dispatch. Offline bottom-up construction is combined with online top-down localization and in-situ growth, subject to dependency-aware qualification.
+
+The framework extends this computational problem into growing control and diagnostic intelligence. Hierarchical Control CCCs organize settings, constraints, applicability, and evidence. Control closure reduces infeasible configurations under declared rules. Internal Residual and Directional Intelligence (RDI) localizes unresolved discrepancies and guides controlled experiments, while CDE-based evolution supports reversible local revisions and branching without unnecessarily discarding previously acquired intelligence.
+
+The central theoretical proposal is Endogenous Method Learning Proliferation: the process of learning one method may expose new, actionable learning problems involving representation, control, diagnosis, qualification, or transfer. Newly qualified methods may subsequently contribute to the acquisition of further methods. The research distinguishes four evidence levels: discovery and admission of learning problems (L1), qualified method acquisition (L2), operational reuse (L3), and independently demonstrated reinforcement of learning capability (L4). Proliferation is governed by evidence, novelty, resource budgets, and independent qualification rather than by maximizing the number of generated problems.
+
+Large language models (LLMs) are investigated as potential pioneers of implicit meta-method behavior and inference-time proliferation. An integrated LLM–Structural Intelligence architecture could combine flexible proposal generation with explicit structural organization, persistent evidence, controlled experiments, and qualified method reuse. Observable inference-time behavior is distinguished from persistent external learning and parameter updates; no claim about an established internal neural mechanism is made.
+
+The v0.1.0 research program is organized around two complementary tracks: structural computation and growing method intelligence. Its planned research inventory includes 18 papers, 12 specifications, 14 examples, 10 extensions, eight research documents, and 18 architectural figures. Synthetic reference examples illustrate selected computational mechanisms and counterexamples. They do not establish real-market predictive performance, autonomous intelligence proliferation, or L4 learning capability reinforcement. Independent comparative experiments, chronological validation, and cross-domain transfer remain future research objectives.
+
+MCN-MLP connects with Market Informetrics, Trajectory Channel Intelligence, Residual and Directional Intelligence, CCC Encoding, and the broader Structural Intelligence method-learning research program. Potential applications extend from financial time series to engineering trajectories, process monitoring, and other structured decision systems.
+
+The project invites collective research relay through reproducible experiments, stronger baselines, counterexamples, implementation contributions, and independent qualification. Its guiding principle is to preserve acquired intelligence, localize new computation, and investigate how qualified intelligence can generate further intelligence.
+
+Keywords: Structural Intelligence; Market Curve Normalization; CCC Encoding; Bottom-Up Structural Composition; Multi-Granularity Learning; Differential Trees; Online In-Situ Growth; Control CCC; Control Closure; Residual and Directional Intelligence; Method Learning; Endogenous Method Learning Proliferation; Learning Capability Reinforcement; LLM–SI Integration; Language Scaling; Collective Learning Relay.
+
+Repository: https://github.com/sizhet/Market-Curve-Normalization-and-Method-Learning-Proliferation

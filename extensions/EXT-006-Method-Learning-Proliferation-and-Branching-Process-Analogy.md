@@ -275,7 +275,7 @@ Internal relay:
 - [Proliferation Metrics](../research/PROLIFERATION-METRICS.md)
 - [EXT-007 — Implicit Meta-Methods and LLM Language Scaling](EXT-007-Implicit-Meta-Methods-and-LLM-Language-Scaling.md) 
 
-Cross-program relay: DGML-IFL supplies residual-driven method learning; MET and IBMT motivate transfer and imitation; GRMI motivates rule growth; RDI supports diagnosis and directional guidance; TCI and MI-SESI provide concrete application environments. These are proposed integration directions, not completed cross-repository implementations. Relative links require release-time verification.
+Cross-program relay: DGML-IFL supplies residual-driven method learning; MET and IBMT motivate transfer and imitation; GRMI motivates rule growth; RDI supports diagnosis and directional guidance; TCI and MI-SESI provide concrete application environments. These are proposed integration directions, not completed cross-repository implementations. 
 
 ## 17. Conclusion
 

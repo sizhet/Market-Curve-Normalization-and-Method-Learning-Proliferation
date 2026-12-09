@@ -341,8 +341,6 @@ Future relays: adaptive framing, multi-granularity alignment, branch selection, 
 - [LLM implicit proliferation lab](EX-013-LLM-Implicit-Proliferation-Lab.md)
 - [MVP validation roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-Relative links target the repository layout and require release-time verification.
-
 > Preserve acquired intelligence, localize new computation, and enable qualified intelligence to generate further intelligence.
 
 The integrated workflow demonstrates finite, controlled structural growth and diagnostic reuse. It does not establish autonomous learning, general intelligence reinforcement, or profitable market prediction.

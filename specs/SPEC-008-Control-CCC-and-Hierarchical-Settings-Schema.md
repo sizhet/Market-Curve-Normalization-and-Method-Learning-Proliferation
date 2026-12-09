@@ -338,6 +338,6 @@ The YAML fragments are illustrative logical schemas, not a complete machine-vali
 - [EX-009 — Control Closure and Search Space Reduction Lab](../examples/EX-009-Control-Closure-and-Search-Space-Reduction-Lab.md)
 - [EXT-003 — Multi-Plane Control Intelligence and Settings Ecology](../extensions/EXT-003-Multi-Plane-Control-Intelligence-and-Settings-Ecology.md)
 
-Repository-relative references include planned assets and require release-time verification. This specification establishes a proposed contract, not evidence of autonomous control learning or intelligence reinforcement.
+Repository-relative references include planned assets. This specification establishes a proposed contract, not evidence of autonomous control learning or intelligence reinforcement.
 
 > Organize settings as qualified control intelligence, inherit what remains applicable, specialize what evidence distinguishes, and evolve control without surrendering the constraints that justify its use.

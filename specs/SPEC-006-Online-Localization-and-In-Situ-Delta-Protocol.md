@@ -292,6 +292,6 @@ Open questions include dynamic dependency discovery, efficient generation storag
 - [SPEC-012 — Learning trigger graph](SPEC-012-Method-Learning-Trigger-Graph-and-Proliferation-Protocol.md)
 - [EX-006 — Offline-to-online growth lab](../examples/EX-006-Offline-to-Online-Differential-Tree-Growth-Lab.md)
 
-The linked assets are repository-relative references and require release-time verification. The YAML records require formal schema implementation; the algorithm and conformance suite require execution before empirical claims can be made.
+The linked assets are repository-relative references. The YAML records require formal schema implementation; the algorithm and conformance suite require execution before empirical claims can be made.
 
 > Preserve evidence independently of interpretation, localize change before computing, qualify every affected contract, and propagate only justified intelligence deltas without sacrificing correctness.

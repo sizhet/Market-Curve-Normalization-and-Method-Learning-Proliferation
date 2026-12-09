@@ -25,6 +25,7 @@ No post-v0.1.0 changes are recorded yet. Future entries should distinguish propo
 - Multi-granularity curve organization, variable-size block indexing and inter-curve correspondence.
 - Offline bottom-up construction combined with online top-down localization, in-situ updates and bottom-up delta propagation.
 - Separate object composition trees, knowledge differential trees and method dispatch structures; many-to-many qualified family–method associations.
+- Anchor-centered Peak, Valley and Cliff word families, finer-grained inflection refinement, compressed filler CCCs, hierarchical Head Search Expressions and data-backed plugin access with bidirectional traceability contracts. These are initial engineering design additions, not newly validated experimental results.
 
 #### Control, diagnosis and localized evolution
 

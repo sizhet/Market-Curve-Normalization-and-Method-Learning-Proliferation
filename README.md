@@ -192,6 +192,8 @@ Market-Curve-Normalization-and-Method-Learning-Proliferation/
 - [EXT 009 Human AI Collective Method Learning Proliferation](extensions/EXT-009-Human-AI-Collective-Method-Learning-Proliferation.md)
 - [EXT 010 Controlled Intelligence Proliferation and ASI Research](extensions/EXT-010-Controlled-Intelligence-Proliferation-and-ASI-Research.md)
 
+The initial structural-word sprint should include first-tier P/V/C candidate extraction, qualified support selection, optional inflection refinement, filler compression, versioned word references and coarse-head retrieval. A simple deterministic plugin registry should support evidence-backed similarity and decision calls with recorded dependencies. Keep the original elementary evidence and compare against fixed-window and extrema-boundary baselines before claiming any advantage.
+
 ## 13. Research governance and evidence
 
 - [BASELINES AND RELATED WORK](research/BASELINES-AND-RELATED-WORK.md)

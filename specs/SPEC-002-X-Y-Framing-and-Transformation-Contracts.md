@@ -75,6 +75,18 @@ The recommended first-tier structural anchor families are Peak, Valley and Cliff
 
 An anchor reference MUST distinguish the internal landmark from the surrounding object's support boundaries. The support-selection contract MUST declare overlap resolution and the treatment of unconfirmed or ambiguous candidates. Framing MUST preserve required anchor identity, direction, duration, amplitude and observation references. Online confirmation MUST use only evidence available at the declared knowledge-time cutoff; occurrence time and confirmation availability MUST remain distinct.
 
+### Y-Framing Reference and Companion-Run Contract
+
+A Y-framing candidate should declare its reference origin, reference scale, selected anchor references, transformation method, applicability conditions, information-preservation policy, and knowledge-time availability.
+
+Reference candidates may include Peak and Valley CCC values, Cliff entry and exit values, global extrema, and starting and ending values.
+
+Multiple framing candidates may coexist as versioned computational perspectives over a shared observation substrate. Simple transformations may be evaluated lazily through downstream Similarity, Distance, Scoring, and Decision Plugins without materializing every transformed curve.
+
+Zero or invalid reference scales shall result in explicit inapplicability or invocation of a separately qualified fallback method.
+
+Comparative companion runs shall retain their method identities, evaluation contracts, computational costs, and qualification evidence. Method selection shall not rely on unavailable future observations or unqualified candidate results.
+
 ## 5. Y framing contract
 
 Y framing establishes the numerical semantics of vertical comparison.

@@ -84,6 +84,22 @@ The anchor is an internal structural reference, not automatically a slicing boun
 
 Filler intervals may be merged or compressed more aggressively where task-relevant information remains protected. Retain duration, amplitude, direction, anchor identity, coordinate contracts and observation references. Derivative estimation, support selection, compression and confirmation policies are learnable control and method objects. Online use must distinguish provisional anchors from confirmed anchors and their actual availability times. This is a recommended initial engineering strategy, not a claim of universally optimal segmentation.
 
+### 3.5 Anchor-Assisted Y-Framing and Companion-Run Method Learning
+
+While structural anchors provide relatively direct references for X-framing, their roles in Y-framing are more perspective-dependent. Peak, Valley, and Cliff CCCs nevertheless provide valuable structural reference candidates for Y-axis normalization.
+
+The initial Y-framing reference space may be constructed from the Y-values of qualified peaks and valleys, the entry and exit levels of cliffs, global maximum and minimum values, and starting and ending values. Cliff transitions additionally provide structurally meaningful amplitude and scale references.
+
+Rather than prematurely selecting a universally preferred Y-framing method, multiple candidate methods may be executed as companion computational perspectives throughout the normalization, localization, comparison, and qualification process.
+
+Candidate methods may include start-relative framing, global-range framing, peak–valley framing, cliff-relative framing, endpoint-relative framing, and multi-anchor framing. An unnormalized representation should also be retained as a baseline where appropriate.
+
+The comparative effectiveness of these methods should be evaluated under declared downstream tasks, information-preservation requirements, structural residuals, retrieval quality, and computational costs. The resulting evidence may support differential organization of framing methods and the learning of context-dependent normalization method dispatch.
+
+For simple affine transformations, candidate framing perspectives may share the same observation and CCC substrate while retaining separate reference origins, scales, and provenance. Detailed transformed values may be generated on demand by downstream computational plugins.
+
+All reference values used in online computation must respect knowledge-time availability. Future extrema, final endpoints, and subsequently confirmed anchors must not be treated as information already available at an earlier decision time.
+
 ## 4. Y framing: value and metric intelligence
 
 | Y method | Expression or principle | Retained context |

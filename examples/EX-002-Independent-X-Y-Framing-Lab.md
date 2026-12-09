@@ -262,6 +262,18 @@ Compare against index-based alignment, fixed-window normalization, z-score scali
 
 A follow-up lab should compare fixed-window slicing, extrema-boundary slicing, and anchor-centered P/V/C slicing with optional inflection refinement and filler compression. Compare coarse-head retrieval against full-detail retrieval, with the same evidence and candidate budget. Include plateaus, steep transitions, missing observations, noisy extrema, overlapping supports, and pairs with identical heads but different internal attributes. Measure anchor/support accuracy against declared references, candidate recall, alignment residual, protected information loss, compression ratio, evidence reads, runtime and online confirmation delay. Verify upstream evidence retrieval and downstream dependency tracking. No results are asserted for this proposed experiment.
 
+### Companion-Run Evaluation of Y-Framing Methods
+
+A further recommended experiment is to execute multiple Y-framing candidates over the same market curve observations and structural CCC representations.
+
+Candidate methods should include start-relative, global-range, peak–valley, cliff-relative, endpoint-relative, and multi-anchor framing, together with an unnormalized baseline where applicable.
+
+The experiment should compare structural alignment quality, candidate retrieval recall, information preservation, residual behavior, noise sensitivity, downstream scoring consistency, and total computational cost.
+
+Particular attention should be given to whether different curve families and computational tasks favor different framing methods, and whether accumulated comparative evidence can improve subsequent normalization method dispatch.
+
+The experiment should also compare full materialization of transformed curves with lazy, plugin-driven transformation over a shared evidence substrate. Online evaluations must use only reference values available at the declared knowledge-time cutoff.
+
 ## 15. Related specifications
 
 - [EX-001 — Synthetic Seed Pattern Normalization Lab](EX-001-Synthetic-Seed-Pattern-Normalization-Lab.md)

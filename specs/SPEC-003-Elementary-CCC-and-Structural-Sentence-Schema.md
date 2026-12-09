@@ -164,6 +164,16 @@ A short encoding may fold distinct original structures into the same representat
 
 UTN-compatible identifiers SHOULD distinguish object types, relation types, operations and method identities. The MVP does not prescribe a universal UTN vocabulary. An LLM may render a sentence as `rising segment followed by rising segment with unchanged slope`, or propose a different segmentation. Such a proposal MUST be parsed, type-checked and numerically verified before becoming an accepted structural assertion. A fluent description is not qualification evidence.
 
+### 8.1 Anchor-centered words, data support and plugin access
+
+A structural word MAY represent an elementary or composed CCC. The recommended first-tier anchor families are Peak, Valley and Cliff. An anchor-centered word MUST preserve its declared transition context and internal landmark reference. It MUST NOT automatically split at the landmark. Inflection-centered words MAY provide finer-grained refinement. Remaining filler words MAY use compressed representations under an explicit preservation contract.
+
+Each word occurrence MUST resolve to an exact object revision, distinct from its family/type identifier and surface label. It MUST retain or reference its observation support, framing, attributes, constituent objects and relations, generation method, control, qualification state and evidence. Family subtype references MUST resolve to versioned definitions. Compressed filler words MUST retain support and declared drill-down paths; unknown or unavailable details MUST NOT be silently treated as zero or equivalent.
+
+Similarity, Distance, Scoring and Decision Plugins MUST declare their required inputs, perspective, method and control revisions, applicability and output semantics. Invocations MUST record the exact word revisions and evidence used, and the resulting score or decision references. Missing required evidence MUST result in an explicit unresolved, deferred or inapplicable outcome rather than fabricated values.
+
+Upstream references MUST support localization to the declared evidence and generation dependencies. Downstream dependency records MUST support identification of recorded consumers, including containing sentences, scores and decisions. Traceability does not imply mathematical invertibility or complete knowledge of unrecorded consumers. The surface word sequence is a derived search view, not a replacement for the data-backed objects.
+
 ## 9. Worked synthetic example
 
 Consider the normalized curves from the preceding transformation specification. All have X coordinates `[0, 0.5, 1]`.

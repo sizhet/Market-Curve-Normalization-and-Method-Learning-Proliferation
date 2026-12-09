@@ -69,6 +69,12 @@ For order-preserving applications, $x_i < x_j$ MUST imply $u_i \le u_j$. Strict 
 
 A completed-window transformation $u=(x-x_0)/(x_{end}-x_0)$ is retrospective unless the endpoint is known at decision time. An online method may instead use a fixed horizon, elapsed time, or a separately versioned estimated endpoint. These alternatives MUST have distinct method identities or declared modes.
 
+### Anchor detection and support contract
+
+The recommended first-tier structural anchor families are Peak, Valley and Cliff. Inflection-centered objects MAY refine the representation. A derivative-based detector MUST declare coordinate frame, estimation and smoothing method, sign-change and plateau policy, prominence or transition thresholds, minimum support and confirmation policy. Cliff detection MUST distinguish supported rapid transitions from missing-data artifacts.
+
+An anchor reference MUST distinguish the internal landmark from the surrounding object's support boundaries. The support-selection contract MUST declare overlap resolution and the treatment of unconfirmed or ambiguous candidates. Framing MUST preserve required anchor identity, direction, duration, amplitude and observation references. Online confirmation MUST use only evidence available at the declared knowledge-time cutoff; occurrence time and confirmation availability MUST remain distinct.
+
 ## 5. Y framing contract
 
 Y framing establishes the numerical semantics of vertical comparison.

@@ -69,6 +69,14 @@ Each type should have a stable UTN-compatible identifier, a versioned definition
 
 Vocabulary growth is itself a method learning problem. A recurring residual that cannot be expressed by existing types may trigger a new type proposal, a refinement of an existing type, or a perspective-specific branch. Such changes require evidence and compatibility checks.
 
+### 5.1 Growing anchor word families and filler words
+
+Peak (P), Valley (V) and Cliff (C) are first-class anchor-centered CCC families. Their internal children preserve the structural transition and its surrounding context. Inflection CCCs may provide finer-grained words. RISE, FALL and FLAT remain useful elementary or connecting structures; they do not replace the complete anchor-centered word.
+
+P, V and C are growing families with qualified differential subtypes, for example P2, V2, V7 and C3. These labels are illustrative identifiers, not a prescribed taxonomy. A word may participate in a higher-level sentence while its family has its own differential organization. A word occurrence, its type, its revision and its family membership are distinct. New subtypes require evidence and qualification; a residual may instead require revision, ambiguity or abstention.
+
+A sentence may be rendered as `P – F – V – F – C`, or at a finer type resolution as `P2 – F – V7 – F – C3`. F denotes a compressed non-anchor filler occurrence, not an assertion that the interval is empty or irrelevant. Its support and evidence remain accessible. The representation may be expanded when a task or residual requires further detail.
+
 ## 6. Structural sentences and relations
 
 A structural sentence is an ordered collection of CCC objects and typed relations under a declared perspective and granularity:
@@ -78,6 +86,14 @@ $$\mathcal{S}^{(g,p)}=\langle (S_1,\ldots,S_k),\mathcal{L},F,p,g,E,R\rangle.$$
 Relations may include PRECEDES, ADJACENT_TO, CONTAINS, RETRACES, RECOVERS, EXCEEDS_REFERENCE, and ALIGNED_WITH. Their semantics must be defined independently of their textual labels. For example, RECOVERS requires a reference level and tolerance; PRECEDES only establishes ordering. Cross-curve alignment links are distinct from within-curve temporal relations.
 
 A sentence may be rendered as `RISE → PULLBACK → RECOVERY`, but that rendering is only a view. Durations, amplitudes, evidence, confidence, framing, and relation parameters remain in the structured record. A sentence may contain nested sentences and alternative interpretations. A graph is therefore a more general storage model than a flat token string, while ordered sequences remain useful for efficient matching.
+
+### 6.1 Data-backed words and bidirectional traceability
+
+Every CCC-Encoding Word is a data-backed structural object, not merely a text label. Its compact surface representation refers to a versioned identity, numerical attributes, internal CCCs and relations, observation support, generation method, control and qualification evidence. A type symbol is a search view; it is not the full occurrence record.
+
+At the surface level, searching CCC words and sentences can resemble ordinary language word and sentence search. During detailed computation, Similarity, Distance, Scoring and Decision Plugins selectively invoke the underlying data and structures required by their declared perspectives. Different plugins may use different attributes, metrics and evidence. A generic similarity score need not be a mathematical distance. Coarse search need not expand every word or impose one universal metric at encoding time.
+
+The representation supports upstream localization to constituent CCCs, original observations, generation methods and qualification evidence, and downstream tracking to containing sentences, family associations, plugin invocations, scores, decisions and dependent methods. These paths require explicit versioned references and recorded dependencies. They do not imply lossless inversion from a compressed symbol. Conventional language systems can also attach external data; the distinguishing design choice here is to make data support and traceability native contracts of the CCC word.
 
 ## 7. Worked synthetic example
 

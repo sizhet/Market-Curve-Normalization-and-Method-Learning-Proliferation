@@ -54,6 +54,14 @@ Three distinct organizations cooperate:
 
 A Variable-Size Block Index supports multi-granularity retrieval without replacing evidence or dependency tracking. Offline construction proceeds bottom-up; online updates localize top-down, qualify a delta in situ and propagate affected contracts bottom-up and across planes. Raw observation locality does not guarantee derived computation locality: changing an endpoint-dependent frame may affect the entire curve.
 
+### Anchor-centered structural words and head search
+
+Market curve time slicing should preferentially extract three first-class anchor families: Peak (P), Valley (V), and Cliff (C). Preserve each as a complete structural CCC with its surrounding context rather than cutting through a peak or valley into separate Up and Down words. Inflection-centered CCCs provide finer-grained refinement. Remaining non-anchor intervals can be represented by more compact filler CCCs, subject to information-preservation requirements.
+
+A compressed sentence such as `P2 – F – V7 – F – C3` provides a coarse-grained Head Search Expression for differential-tree localization and candidate normalization method dispatch. P, V and C are growing families, not fixed atomic symbols. Each word has explicit data and structural support accessible to Similarity, Distance, Scoring and Decision Plugins. The surface search can resemble language search, while the underlying computation supports upstream evidence localization and downstream dependency tracking. A matching head retrieves candidates; it does not establish structural equivalence.
+
+See [framing](papers/MCN-MLP-003-X-Y-Framing-Alignment-and-Information-Preservation.md), [structural words](papers/MCN-MLP-004-CCC-Encoded-Curve-Segments-and-Structural-Sentences.md) and [method dispatch](papers/MCN-MLP-009-Differential-Organization-and-Normalization-Method-Dispatch.md).
+
 ## 5. Integrated growing intelligence architecture
 
 ![LLM–SI integrated growing intelligence architecture](figures/Fig-018-LLM-SI-Integrated-Growing-Intelligence-Architecture.png)

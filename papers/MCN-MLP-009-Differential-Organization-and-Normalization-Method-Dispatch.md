@@ -137,6 +137,14 @@ D denotes structural discrepancy, L information loss, C computational cost, and 
 
 The method may be executed on a bounded trial region. If qualification fails, the dispatcher can test another candidate, request evidence, or return unresolved. The best available score does not imply an acceptable result.
 
+### 7.1 Compressed structural sentences as Head Search Expressions
+
+Preserve anchor-centered P, V and C words and compress intervening filler words to construct a coarse-grained Head Search Expression. For example, `P – F – V – F – C` may retrieve a broad structural family, while `P2 – F – V7 – F – C3` refines the search through qualified subtype organization. Each word family can itself be differentially organized, enabling localization both across sentences and within words.
+
+Phase I uses compact heads, typed sequence matching and differential-tree organization to retrieve plausible curve families and associated normalization methods. Approximate matching and alternative branches may be required for uncertain, missing or additional anchors. Phase II invokes specialized Similarity, Distance, Scoring and Decision Plugins to compare anchor correspondence, numerical attributes, internal structure, filler details and retained evidence. Family membership, method applicability and result qualification remain separate predicates.
+
+Head equality is not curve equivalence. Compression may conceal relevant differences; filler drill-down and residual-driven refinement must remain available. Retrieval recall, cost, granularity selection and plugin dispatch are research and method learning targets, not established performance improvements.
+
 ## 8. Two-Ways CCC qualification
 
 Forward qualification asks whether the method maps the observation to the claimed common representation within declared tolerances. Reverse qualification asks whether the representation, transformation record, and retained evidence support the claimed correspondence to the observation, including distinctions that must not disappear.

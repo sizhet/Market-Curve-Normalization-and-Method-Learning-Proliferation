@@ -74,6 +74,16 @@ An anchor may be a session open, a detected turning event, or another qualified 
 
 A candidate warping path must preserve order and satisfy declared bounds on local stretch, anchor displacement, and permitted unmatched intervals. Dynamic time warping is a useful baseline, not a license to remove all temporal differences. A many-to-one alignment is not an invertible coordinate transformation; source correspondence must remain explicit.
 
+### 3.4 Anchor-centered structural time slicing
+
+Peaks, valleys and cliffs are recommended as three first-class structural anchor families for market curve framing and time slicing. For a sufficiently smooth curve, a peak or valley can be detected by a first-derivative zero crossing with a positive-to-negative or negative-to-positive sign change, respectively. A second-derivative sign change identifies a candidate inflection point and can support finer-grained refinement. A zero derivative alone is insufficient. Discrete observations require qualified estimation, including plateau and non-smooth turning-point policies.
+
+Cliffs capture significant rapid transitions, including steep rises, steep falls and jumps. Their detection may use local rate, displacement, duration, neighborhood contrast or change-point evidence. A missing-data gap must not be silently classified as a verified price jump. Curve morphology alone does not establish an economic cause.
+
+The anchor is an internal structural reference, not automatically a slicing boundary. Extract complete Peak CCCs, Valley CCCs and Cliff CCCs with qualified surrounding support before organizing the remaining filler intervals. A Peak CCC preserves the rising-to-falling transition; a Valley CCC preserves the falling-to-rising transition; a Cliff CCC preserves the transition and its before/after context. Support boundaries and overlaps require explicit qualification. First-tier priority is a preservation policy, not a mandatory serial detection order.
+
+Filler intervals may be merged or compressed more aggressively where task-relevant information remains protected. Retain duration, amplitude, direction, anchor identity, coordinate contracts and observation references. Derivative estimation, support selection, compression and confirmation policies are learnable control and method objects. Online use must distinguish provisional anchors from confirmed anchors and their actual availability times. This is a recommended initial engineering strategy, not a claim of universally optimal segmentation.
+
 ## 4. Y framing: value and metric intelligence
 
 | Y method | Expression or principle | Retained context |

@@ -202,6 +202,14 @@ A coarse parent MAY be sufficient for a query whose purpose tolerates its approx
 
 Approximate vector search MAY omit relevant candidates; its recall must be measured against exact search. A distance in an encoding space is not a qualification certificate. Two-Ways CCC evaluation MUST use the relevant explicit contracts and evidence.
 
+### 9.1 Head search and expandable filler words
+
+A Head Search Expression MAY project a structural sentence onto anchor family or subtype labels and compressed filler labels. It MUST declare its perspective, granularity, vocabulary version, compression policy and references to the underlying word occurrences. Head matching MUST NOT be treated as a qualification of underlying curve equivalence.
+
+A filler word MAY serve as an expandable structural space holder. Its observation support and drill-down references MUST be retained. Expansion MAY reveal additional qualified structural words and require localized reorganization. Within a declared non-overlapping frontier, anchor and filler supports MUST respect the existing coverage and shared-endpoint contracts; alternative or nested interpretations MUST NOT be counted as additional independent coverage.
+
+Approximate head retrieval MAY prioritize candidates but MUST NOT substitute for mandatory dependency discovery or evidence-based qualification. Detailed comparisons MAY invoke versioned scoring and decision plugins on selected blocks. Revisions to a head or word MUST propagate through recorded dependent indexes and results under the existing update protocol.
+
 ## 10. Online in-situ growth
 
 ![Offline construction and online in-situ growth](../figures/Fig-008-Offline-Construction-and-Online-In-Situ-Growth.png)

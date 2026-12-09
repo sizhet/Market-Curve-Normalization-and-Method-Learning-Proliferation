@@ -63,6 +63,10 @@ CCC is used in the SI sense of a structured representation of commonality under 
 Given a seed group $G=\{C_1,\ldots,C_m\}$ provisionally believed to share a pattern, learn a candidate result
 
 $$
+\mathcal{L}(G,P)=(C^{\ast},M^{\ast},Q^{\ast},R^{\ast}).
+$$
+
+$$
 \mathcal{L}(G,P)=(C^*,M^*,Q^*,R^*).
 $$
 

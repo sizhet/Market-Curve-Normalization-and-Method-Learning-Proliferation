@@ -312,7 +312,7 @@ ASI-related implications remain speculative. The near-term objective is a bounde
 - [MVP roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 - [Relay invitation](../RELAY-INVITATION.md)
 
-Related research entry points: [MI-SESI](https://github.com/sizhet/Market-Informetrics-and-Structural-Intelligence), [RDI](https://github.com/sizhet/Residual-and-Directional-Intelligence), [DGML-IFL](https://github.com/sizhet/Dynamic-Growing-Method-Learning-and-Iterative-Localization), [LMSI](https://github.com/sizhet/Language-Mediated-Structural-Intelligence), and [CICWE](https://github.com/sizhet/Comparative-Intelligence-of-CCC-Encoding-and-Word-Encoding). Repository links are research navigation, not independent empirical evidence. Planned local links require release-time verification.
+Related research entry points: [MI-SESI](https://github.com/sizhet/Market-Informetrics-and-Structural-Intelligence), [RDI](https://github.com/sizhet/Residual-and-Directional-Intelligence), [DGML-IFL](https://github.com/sizhet/Dynamic-Growing-Method-Learning-and-Iterative-Localization), [LMSI](https://github.com/sizhet/Language-Mediated-Structural-Intelligence), and [CICWE](https://github.com/sizhet/Comparative-Intelligence-of-CCC-Encoding-and-Word-Encoding). Repository links are research navigation, not independent empirical evidence. 
 
 ## 19. Conclusion
 

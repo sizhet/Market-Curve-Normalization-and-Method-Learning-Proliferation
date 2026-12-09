@@ -292,6 +292,6 @@ Research foundations: [MCN-MLP-015](../papers/MCN-MLP-015-Endogenous-Method-Lear
 
 Validation relay: [EX-012](../examples/EX-012-Method-Learning-Proliferation-Lab.md), [EX-013](../examples/EX-013-LLM-Implicit-Proliferation-Lab.md), [EX-014](../examples/EX-014-Integrated-Market-Curve-Intelligence-Lab.md), and [Proliferation Metrics](../research/PROLIFERATION-METRICS.md).
 
-Open research includes learned trigger selection, semantic problem identity, cross-domain transfer, lifecycle economics, and controlled reinforcement of diagnostic and control meta-methods. The MVP uses explicit typed records, finite budgets, deterministic admission policies, and external authorization. These are provisional design choices, not assertions of optimality. Repository links and figures are planned references to be checked before release.
+Open research includes learned trigger selection, semantic problem identity, cross-domain transfer, lifecycle economics, and controlled reinforcement of diagnostic and control meta-methods. The MVP uses explicit typed records, finite budgets, deterministic admission policies, and external authorization. These are provisional design choices, not assertions of optimality. 
 
 **Engineering principle:** Let qualified intelligence discover further learning problems, let evidence determine which methods deserve preservation, and let controlled comparative evaluation determine whether the ability to learn has actually grown.

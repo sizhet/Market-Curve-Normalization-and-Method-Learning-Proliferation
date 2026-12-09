@@ -309,6 +309,6 @@ These are proposed tests, not executed results. Numerical comparisons require de
 - [EX-004 — Homogeneous and heterogeneous composition lab](../examples/EX-004-Homogeneous-and-Heterogeneous-Composition-Lab.md)
 - [EXT-002 — Finite-element inspiration](../extensions/EXT-002-Finite-Element-Inspiration-and-Compositional-Intelligence.md)
 
-The finite-element analogy motivates local computational objects and their assembly; it does not imply that this curve algorithm is a finite-element solver. All relative links are planned repository paths and require release-time verification. The schema, thresholds and deterministic search policy are proposed MVP decisions subject to revision after testing.
+The finite-element analogy motivates local computational objects and their assembly; it does not imply that this curve algorithm is a finite-element solver. All relative links are repository paths and require release-time verification. The schema, thresholds and deterministic search policy are proposed MVP decisions subject to revision after testing.
 
 > **Merge what can be qualified as common, compose what must remain distinct, and preserve the evidence that permits intelligence to grow again.**

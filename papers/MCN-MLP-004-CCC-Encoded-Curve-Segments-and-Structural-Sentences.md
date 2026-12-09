@@ -208,7 +208,7 @@ Predefine success thresholds and evaluation datasets. A negative result is usefu
 
 The first implementation should use a small deterministic vocabulary, explicit numerical attributes, reversible composition, and evidence references. Add learned embeddings, richer grammar, and LLM-assisted proposals only when residuals justify their cost. The full architecture is not a prerequisite for the first laboratory.
 
-Related planned repository assets:
+Related repository assets:
 
 - [SPEC-003 — Elementary CCC and Structural Sentence Schema](../specs/SPEC-003-Elementary-CCC-and-Structural-Sentence-Schema.md)
 - [SPEC-004 — Bottom-Up Merge and Composition Primitives](../specs/SPEC-004-Bottom-Up-Merge-and-Composition-Primitives.md)

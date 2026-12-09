@@ -310,7 +310,6 @@ Relevant research connections include incremental computation, truth maintenance
 - [Claims and evidence](../research/CLAIMS-AND-EVIDENCE.md)
 - [MVP validation roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-Links to planned assets are provisional until repository assembly and release checks.
 
 ## 19. Conclusion
 

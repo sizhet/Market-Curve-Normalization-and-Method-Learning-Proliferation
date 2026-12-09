@@ -90,7 +90,7 @@ Adjacent objects with compatible properties may be merged into a larger object o
 
 Objects with different properties may form a meaningful higher-level pattern. A fall followed by a stable interval may form a candidate correction structure; a rise, correction and recovery may form a candidate continuation structure. These are structural descriptions, not predictions of future market behavior.
 
-Heterogeneous composition requires typed relations, ordering and context. It cannot be reduced to numerical similarity. See [MCN-MLP-006](MCN-MLP-006-Homogeneous-Merge-and-Heterogeneous-Structural-Composition.md) for the planned detailed treatment.
+Heterogeneous composition requires typed relations, ordering and context. It cannot be reduced to numerical similarity. See [MCN-MLP-006](MCN-MLP-006-Homogeneous-Merge-and-Heterogeneous-Structural-Composition.md) for the detailed treatment.
 
 ## 5. Composable summaries and global compatibility
 
@@ -204,7 +204,7 @@ Two distinct updates must be supported:
 
 Changed summaries propagate bottom-up along affected dependencies. Provisional online patterns may be revised when later observations arrive, but historical decisions must retain their original as-of-time evidence and method versions. No retrospective rewrite should be presented as a causal online result.
 
-See [MCN-MLP-008](MCN-MLP-008-Offline-Construction-and-Online-In-Situ-Growth.md) for the planned online protocol.
+See [MCN-MLP-008](MCN-MLP-008-Offline-Construction-and-Online-In-Situ-Growth.md) for the  online protocol.
 
 ## 11. Intra-curve composition versus inter-curve learning
 
@@ -281,7 +281,7 @@ Each hypothesis can fail. Noise, nonlocal dependencies, ambiguous segmentation, 
 - [EX-003 — Elementary CCC Bottom-Up Composition Lab](../examples/EX-003-Elementary-CCC-Bottom-Up-Composition-Lab.md)
 - [EXT-002 — Finite-Element Inspiration and Compositional Intelligence](../extensions/EXT-002-Finite-Element-Inspiration-and-Compositional-Intelligence.md)
 
-Forward links and the figure reference are planned repository assets. Cross-domain relay opportunities include trajectory channels, industrial processes, geological sequences and software execution traces. Their transfer conditions require independent validation. A systematic related-work review is reserved for the research directory.
+Forward links and the figure reference are repository assets. Cross-domain relay opportunities include trajectory channels, industrial processes, geological sequences and software execution traces. Their transfer conditions require independent validation. A systematic related-work review is reserved for the research directory.
 
 ## 17. Conclusion
 

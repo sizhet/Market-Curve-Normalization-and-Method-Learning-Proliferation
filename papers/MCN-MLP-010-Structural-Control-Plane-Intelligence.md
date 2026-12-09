@@ -283,7 +283,7 @@ Open questions include how to choose the organization perspective, when to split
 - [EXT-003 — Multi-Plane Control Intelligence and Settings Ecology](../extensions/EXT-003-Multi-Plane-Control-Intelligence-and-Settings-Ecology.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-These are planned repository-relative references. Related research directions include RDI for diagnosis, DGML-IFL for growing method learning, and CDE for reversible structural evolution. Their integration is a research proposal rather than an established interoperability result.
+These are repository-relative references. Related research directions include RDI for diagnosis, DGML-IFL for growing method learning, and CDE for reversible structural evolution. Their integration is a research proposal rather than an established interoperability result.
 
 ## 18. Conclusion
 

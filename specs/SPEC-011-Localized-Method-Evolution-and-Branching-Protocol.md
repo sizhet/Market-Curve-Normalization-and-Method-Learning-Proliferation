@@ -276,7 +276,7 @@ Related specifications:
 - [MCN-MLP-014 — Localized Evolution and Preservation of Acquired Intelligence](../papers/MCN-MLP-014-Localized-Evolution-and-Preservation-of-Acquired-Intelligence.md)
 - [EX-011 — Localized Revision and Method Branching Lab](../examples/EX-011-Localized-Revision-and-Method-Branching-Lab.md)
 
-The MVP assumes immutable logical generations, explicit acyclic dependencies, isolated replay, deterministic qualification and fixed external meta-control. Dynamic dependency discovery, learned branch predicates, distributed transactions, branch consolidation and LLM-assisted intervention proposals remain research directions. The YAML records require formal schema implementation; repository links and figures are planned references pending release integration.
+The MVP assumes immutable logical generations, explicit acyclic dependencies, isolated replay, deterministic qualification and fixed external meta-control. Dynamic dependency discovery, learned branch predicates, distributed transactions, branch consolidation and LLM-assisted intervention proposals remain research directions. The YAML records require formal schema implementation.
 
 The central research question is whether qualified local evolution can preserve acquired capability while reducing lifecycle learning cost and enabling subsequent method learning. This requires controlled experiments, not merely a growing registry of branches.
 

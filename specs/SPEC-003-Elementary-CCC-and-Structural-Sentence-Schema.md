@@ -306,6 +306,4 @@ No machine-readable validation schema, runtime implementation or empirical confo
 - [Language-Mediated Structural Intelligence](https://github.com/sizhet/Language-Mediated-Structural-Intelligence)
 - [Comparative Intelligence of CCC Encoding and Word Encoding](https://github.com/sizhet/Comparative-Intelligence-of-CCC-Encoding-and-Word-Encoding)
 
-Relative links refer to the planned repository structure and require release-time verification.
-
 > Define elementary intelligence relative to its purpose, preserve the evidence behind every structural assertion, and let qualified nodes and links compose into growing intelligence without erasing their distinctions.

@@ -67,7 +67,7 @@ The research includes a retrospective human–AI case record and prospective con
 
 ## 5. Research assets
 
-The planned release inventory comprises 96 files, including the release documentation and license:
+The release inventory comprises 96 files, including the release documentation and license:
 
 | Asset group | Count | Purpose |
 | --- | ---: | --- |

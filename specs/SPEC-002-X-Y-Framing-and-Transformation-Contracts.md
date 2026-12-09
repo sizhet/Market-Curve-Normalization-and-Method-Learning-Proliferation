@@ -316,6 +316,6 @@ Normalization quality does not establish predictive value, trading profitability
 - [EX-002 — Independent X-Y Framing Lab](../examples/EX-002-Independent-X-Y-Framing-Lab.md)
 - [EXT-001 — From Market Curves to General Trajectory Normalization](../extensions/EXT-001-From-Market-Curves-to-General-Trajectory-Normalization.md)
 
-Links refer to the planned repository structure and require release-time verification. Cross-domain relay to trajectory channels, engineering measurements, and other ordered observations requires target-specific units, invariants, and evidence qualification.
+Links refer to the repository structure and require release-time verification. Cross-domain relay to trajectory channels, engineering measurements, and other ordered observations requires target-specific units, invariants, and evidence qualification.
 
 > Learn X and Y framing independently where possible, qualify their structural consequences jointly, preserve the evidence behind every transformation, and let residuals guide the evolution of normalization intelligence.

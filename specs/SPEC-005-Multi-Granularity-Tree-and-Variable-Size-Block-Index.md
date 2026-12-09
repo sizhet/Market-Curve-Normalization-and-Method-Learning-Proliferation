@@ -346,6 +346,6 @@ A new index policy may improve retrieval without improving method learning capab
 - [EX-005 — Inter-curve alignment](../examples/EX-005-Multi-Granularity-Inter-Curve-Alignment-Lab.md)
 - [EX-006 — Online growth](../examples/EX-006-Offline-to-Online-Differential-Tree-Growth-Lab.md)
 
-The MVP uses a logical interval-based index, ordered composition trees, immutable generations, and deterministic qualification. Physical database selection, formal machine-readable schemas, distributed consistency, learned indexing, and comparative performance evaluation remain open engineering work. Repository links and figure placements are planned and require release-time verification.
+The MVP uses a logical interval-based index, ordered composition trees, immutable generations, and deterministic qualification. Physical database selection, formal machine-readable schemas, distributed consistency, learned indexing, and comparative performance evaluation remain open engineering work. 
 
 > Organize intelligence at the granularity justified by evidence, locate it through variable-size computational access, and preserve the structural paths through which it can be qualified and grown again.

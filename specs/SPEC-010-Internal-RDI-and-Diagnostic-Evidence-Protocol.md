@@ -287,7 +287,7 @@ Compare against full recomputation, trace-only diagnosis, fixed rule-based fault
 
 ## 18. Boundaries and related documents
 
-The MVP assumes versioned deterministic traces, explicit dependencies, finite diagnostic budgets and fixed external meta-control. Learned diagnostic dispatch, dynamic dependency discovery and higher-order diagnostic learning remain research directions. YAML examples require formal schema implementation; the conformance suite requires execution. Figure and document links are planned repository-relative references.
+The MVP assumes versioned deterministic traces, explicit dependencies, finite diagnostic budgets and fixed external meta-control. Learned diagnostic dispatch, dynamic dependency discovery and higher-order diagnostic learning remain research directions. YAML examples require formal schema implementation; the conformance suite requires execution. Figure and document links are repository-relative references.
 
 - [MCN-MLP-012 — Internal RDI and Cross-Plane Fault Localization](../papers/MCN-MLP-012-Internal-RDI-and-Cross-Plane-Fault-Localization.md)
 - [MCN-MLP-013 — Diagnostic Method Learning and Controlled Delta Experiments](../papers/MCN-MLP-013-Diagnostic-Method-Learning-and-Controlled-Delta-Experiments.md)

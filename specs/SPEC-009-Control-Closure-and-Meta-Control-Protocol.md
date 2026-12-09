@@ -309,6 +309,4 @@ The MVP assumes finite domains, deterministic registered predicates, explicit cr
 - [MCN-MLP-011 — Control Closure and Residual-Driven Settings Learning](../papers/MCN-MLP-011-Control-Closure-and-Residual-Driven-Settings-Learning.md)
 - [EX-009 — Control Closure and Search Space Reduction Lab](../examples/EX-009-Control-Closure-and-Search-Space-Reduction-Lab.md)
 
-Repository-relative references are planned and require release-time verification.
-
 > **Close the control constraints before spending computation, preserve feasible intelligence while excluding infeasible choices, and let qualified control learning reinforce method learning without allowing it to authorize itself.**

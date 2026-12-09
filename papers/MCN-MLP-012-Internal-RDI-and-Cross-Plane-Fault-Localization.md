@@ -273,7 +273,7 @@ Relevant established comparison families include program slicing, dependency-bas
 - [EXT-005 — Missing Intelligence and Structural Completion](../extensions/EXT-005-Missing-Intelligence-and-Structural-Completion.md)
 - [Residual and Directional Intelligence research repository](https://github.com/sizhet/Residual-and-Directional-Intelligence)
 
-Relative links refer to the planned repository structure. The figure and companion documents may be produced in subsequent relay steps.
+Relative links refer to the repository structure. The figure and companion documents may be produced in subsequent relay steps.
 
 ## 18. Conclusion
 

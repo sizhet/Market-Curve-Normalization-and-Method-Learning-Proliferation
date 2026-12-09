@@ -393,7 +393,7 @@ The intended relay is bidirectional: existing research provides candidate comput
 | 015–017 | Proliferation, reinforcement and the LLM hypothesis |
 | 018 | Integrated growing intelligence and cross-domain relay |
 
-The planned repository includes 12 specifications, 14 example laboratories, 10 extensions, eight research-governance documents and 18 figures. Specifications define candidate interfaces and lifecycle contracts; examples define reproducible experiments rather than fabricated results. The research directory records claims, hypotheses, baselines, metrics, open residuals and the qualitative human-AI case.
+The repository includes 12 specifications, 14 example laboratories, 10 extensions, eight research-governance documents and 18 figures. Specifications define candidate interfaces and lifecycle contracts; examples define reproducible experiments rather than fabricated results. The research directory records claims, hypotheses, baselines, metrics, open residuals and the qualitative human-AI case.
 
 Key planned companion documents:
 
@@ -404,7 +404,7 @@ Key planned companion documents:
 - [Human-AI Research Case Record](../research/HUMAN-AI-RESEARCH-CASE-RECORD.md)
 - [Method Learning Trigger Graph and Proliferation Protocol](../specs/SPEC-012-Method-Learning-Trigger-Graph-and-Proliferation-Protocol.md)
 
-These links identify planned repository assets and may remain unresolved during initial assembly.
+These links identify repository assets and may remain unresolved during initial assembly.
 
 ## 15. Open Residuals and Collective Learning Relay
 

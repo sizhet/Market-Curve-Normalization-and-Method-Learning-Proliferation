@@ -263,7 +263,7 @@ Internal connections:
 
 External research directions include incremental view maintenance, streaming segmentation, online clustering, concept drift, event sourcing, incremental computation and dynamic indexes. These are relevant comparison families, not claims of novelty over established techniques. A systematic literature comparison belongs in [BASELINES-AND-RELATED-WORK](../research/BASELINES-AND-RELATED-WORK.md).
 
-Cross-program relay opportunities include RDI for diagnostic localization, TCI for evolving trajectory channels, DGML-IFL for counterexample-driven method learning, and MI-SESI for causal market-event processing. The planned repository links and figure reference may remain unresolved until their corresponding assets are created.
+Cross-program relay opportunities include RDI for diagnostic localization, TCI for evolving trajectory channels, DGML-IFL for counterexample-driven method learning, and MI-SESI for causal market-event processing. The repository links and figure reference may remain unresolved until their corresponding assets are created.
 
 ## 18. Conclusion
 

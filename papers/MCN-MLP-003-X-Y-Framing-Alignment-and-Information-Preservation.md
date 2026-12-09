@@ -211,7 +211,7 @@ framing_method:
   qualification: pending
 ```
 
-This illustrative record is not a normative schema. The corresponding planned contract is [SPEC-002](../specs/SPEC-002-X-Y-Framing-and-Transformation-Contracts.md). In implementation, parameter values, source mappings, availability timestamps, and evidence references must be populated per execution.
+This illustrative record is not a normative schema. The corresponding contract is [SPEC-002](../specs/SPEC-002-X-Y-Framing-and-Transformation-Contracts.md). In implementation, parameter values, source mappings, availability timestamps, and evidence references must be populated per execution.
 
 ## 12. Internal RDI and localized evolution
 
@@ -223,7 +223,7 @@ This creates a potential learning trigger: failure of a framing method can motiv
 
 ## 13. MVP validation laboratory
 
-The planned [EX-002](../examples/EX-002-Independent-X-Y-Framing-Lab.md) should begin with synthetic curves with known transformations and protected events, followed by historical market observations under time-respecting splits.
+[EX-002](../examples/EX-002-Independent-X-Y-Framing-Lab.md) should begin with synthetic curves with known transformations and protected events, followed by historical market observations under time-respecting splits.
 
 | Experiment | Comparison | Primary measurements |
 |---|---|---|
@@ -268,5 +268,3 @@ Separate the axes for method expression and search. Reunite them for structural 
 - [MCN-MLP-012 — Internal RDI and Cross-Plane Fault Localization](MCN-MLP-012-Internal-RDI-and-Cross-Plane-Fault-Localization.md)
 - [SPEC-002 — X-Y Framing and Transformation Contracts](../specs/SPEC-002-X-Y-Framing-and-Transformation-Contracts.md)
 - [EX-002 — Independent X-Y Framing Lab](../examples/EX-002-Independent-X-Y-Framing-Lab.md)
-
-Links to planned assets become active as the repository is assembled. Related-work coverage and empirical validation remain pending.

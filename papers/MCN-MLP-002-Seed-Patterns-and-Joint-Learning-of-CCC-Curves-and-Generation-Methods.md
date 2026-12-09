@@ -179,7 +179,7 @@ residuals:
   - variable_sampling_alignment
 ```
 
-This illustrative record is not the final normative schema. The planned SPEC-007 defines family and dispatch contracts. UTN-based identity, versioning, evidence references and explicit control dependencies should allow a method to be reproduced and compared with alternatives.
+This illustrative record is not the final normative schema. SPEC-007 defines family and dispatch contracts. UTN-based identity, versioning, evidence references and explicit control dependencies should allow a method to be reproduced and compared with alternatives.
 
 A candidate method may be proposed, tested, qualified for a limited scope, suspended, revised, branched or retired. Qualification is conditional on perspective, data regime, method version and evaluation protocol. A revision must not silently inherit evidence that no longer applies.
 
@@ -275,7 +275,7 @@ Open residuals include representation identifiability, perspective selection, se
 
 ## 14. Repository connections and relay
 
-The following planned documents provide complementary responsibilities:
+The following documents provide complementary responsibilities:
 
 -   [MCN-MLP-003 --- X-Y Framing Alignment and Information Preservation](MCN-MLP-003-X-Y-Framing-Alignment-and-Information-Preservation.md)
 -   [MCN-MLP-004 --- CCC-Encoded Curve Segments and Structural Sentences](MCN-MLP-004-CCC-Encoded-Curve-Segments-and-Structural-Sentences.md)

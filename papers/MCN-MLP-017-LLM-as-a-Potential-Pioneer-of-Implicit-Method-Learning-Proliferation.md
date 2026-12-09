@@ -75,7 +75,7 @@ A qualified method may be committed to K through a reversible CDE delta. Neither
 | Qualification | Ask how to distinguish alignment failure from merge failure | Execute a discriminating experiment |
 | Transfer | Adapt a curve method to a machine sensor trajectory | Requalify units, sampling and event semantics |
 
-The LLM may propose triggers in any order. SI records their parent relationships, supporting evidence, and status. Fixed workflow steps are labeled as planned decomposition rather than counted automatically as endogenous discoveries. A genuinely new problem must be distinguished from paraphrases and already registered problems.
+The LLM may propose triggers in any order. SI records their parent relationships, supporting evidence, and status. Fixed workflow steps are labeled as decomposition rather than counted automatically as endogenous discoveries. A genuinely new problem must be distinguished from paraphrases and already registered problems.
 
 ## 6. CCC as the Explicit Interface
 
@@ -251,8 +251,6 @@ Relay opportunities include trajectory channel construction, RDI-guided explorat
 - [Related Work](../research/BASELINES-AND-RELATED-WORK.md)
 - [LMSI](https://github.com/sizhet/Language-Mediated-Structural-Intelligence)
 - [DGML-IFL](https://github.com/sizhet/Dynamic-Growing-Method-Learning-and-Iterative-Localization)
-
-Relative links are planned repository paths and should be checked at release.
 
 ## 18. Conclusion
 

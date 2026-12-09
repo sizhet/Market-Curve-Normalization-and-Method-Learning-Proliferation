@@ -307,7 +307,7 @@ The relationship between learned control policies and conventional constraint pr
 - [Multi-Plane Control Intelligence and Settings Ecology](../extensions/EXT-003-Multi-Plane-Control-Intelligence-and-Settings-Ecology.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-Links refer to the planned repository structure; companion assets may not yet exist at the time of drafting.
+Links refer to the repository structure; companion assets may not yet exist at the time of drafting.
 
 ## 18. Conclusion
 

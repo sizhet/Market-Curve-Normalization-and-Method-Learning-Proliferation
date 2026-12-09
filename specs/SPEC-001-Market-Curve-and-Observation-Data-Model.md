@@ -345,7 +345,7 @@ The same evidence model may be adapted to general trajectories and historical ev
 
 The MVP deliberately leaves source-specific corporate action semantics, multi-venue clock reconciliation, streaming concurrency, canonical serialization format, privacy and retention policies, and distributed snapshot consistency for subsequent engineering work. These are not assumed solved by the proposed model.
 
-The candidate YAML records are illustrative contracts rather than a complete machine-validated schema. A later implementation SHOULD publish JSON Schema or equivalent typed definitions and executable conformance tests. Planned relative links and figure assets require repository-level release verification.
+The candidate YAML records are illustrative contracts rather than a complete machine-validated schema. A later implementation SHOULD publish JSON Schema or equivalent typed definitions and executable conformance tests. 
 
 ## 18. Closing principle
 

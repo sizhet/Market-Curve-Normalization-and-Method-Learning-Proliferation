@@ -341,7 +341,7 @@ Future relays: adaptive framing, multi-granularity alignment, branch selection, 
 - [LLM implicit proliferation lab](EX-013-LLM-Implicit-Proliferation-Lab.md)
 - [MVP validation roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-Relative links target the planned repository layout and require release-time verification.
+Relative links target the repository layout and require release-time verification.
 
 > Preserve acquired intelligence, localize new computation, and enable qualified intelligence to generate further intelligence.
 

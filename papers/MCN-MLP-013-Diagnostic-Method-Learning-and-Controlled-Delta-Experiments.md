@@ -261,7 +261,7 @@ These are local candidate refinements of the repository's research agenda; ident
 - [MVP validation roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 - [Residual and Directional Intelligence](https://github.com/sizhet/Residual-and-Directional-Intelligence)
 
-Links to planned repository assets are intentional. A release check should verify their availability. Related-work comparison with fault localization, model-based diagnosis, design of experiments, active learning, and automated debugging remains a research task rather than a claim of novelty over those disciplines.
+Links to repository assets are intentional. A release check should verify their availability. Related-work comparison with fault localization, model-based diagnosis, design of experiments, active learning, and automated debugging remains a research task rather than a claim of novelty over those disciplines.
 
 ## 18. Conclusion
 

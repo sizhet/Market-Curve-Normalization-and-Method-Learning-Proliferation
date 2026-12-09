@@ -66,10 +66,6 @@ $$
 \mathcal{L}(G,P)=(C^{\ast},M^{\ast},Q^{\ast},R^{\ast}).
 $$
 
-$$
-\mathcal{L}(G,P)=(C^*,M^*,Q^*,R^*).
-$$
-
 - $C^*$: candidate CCC Curve, structural skeleton, channel or generative family.
 - $M^*$: reusable generation and normalization method, including its calling structure and applicability conditions.
 - $Q^*$: qualification record, including positive evidence, counterexamples and evaluation conditions.

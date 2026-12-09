@@ -260,6 +260,8 @@ A framing registry should distinguish method definition, fitted state and transf
 
 Compare against index-based alignment, fixed-window normalization, z-score scaling and dynamic time warping using independently specified invariance and preservation criteria. Add irregular sampling, noise, missing observations, negative endpoint displacement, flat curves and chronological holdouts. Measure false merges, false splits, reconstruction error, computation and update cost. This tiny synthetic population cannot estimate generalization or demonstrate superiority to established methods. Future method learning should search over candidate transformations and their applicability predicates using separate training and qualification evidence.
 
+A follow-up lab should compare fixed-window slicing, extrema-boundary slicing, and anchor-centered P/V/C slicing with optional inflection refinement and filler compression. Compare coarse-head retrieval against full-detail retrieval, with the same evidence and candidate budget. Include plateaus, steep transitions, missing observations, noisy extrema, overlapping supports, and pairs with identical heads but different internal attributes. Measure anchor/support accuracy against declared references, candidate recall, alignment residual, protected information loss, compression ratio, evidence reads, runtime and online confirmation delay. Verify upstream evidence retrieval and downstream dependency tracking. No results are asserted for this proposed experiment.
+
 ## 15. Related specifications
 
 - [EX-001 — Synthetic Seed Pattern Normalization Lab](EX-001-Synthetic-Seed-Pattern-Normalization-Lab.md)

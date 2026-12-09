@@ -82,6 +82,10 @@ constraint:
 
 The MVP SHOULD support deterministic typed predicates and declarative conjunctions. Arbitrary generated executable code MUST NOT be evaluated merely because it appears in a control record. An approved evaluator registry provides the execution boundary.
 
+### Anchor, compression and search settings
+
+Candidate setting families include derivative estimation and smoothing scale, peak/valley prominence and plateau policy, cliff magnitude/rate/duration criteria, inflection sensitivity, left/right support selection, overlap resolution, minimum anchor separation, confirmation delay, filler compression bounds, head granularity, approximate matching limits and plugin selection. Each setting MUST declare its units, scope, applicability, inheritance and qualification requirements under the existing schema. First-tier anchor preservation and causal evidence requirements are explicit constraints; a favorable search score MUST NOT override them. Settings and reusable setting-selection methods remain distinct learning objects.
+
 ## 5. Hierarchical Settings Tree
 
 The Settings Tree organizes control assertions by scope specialization. A parent provides reusable defaults and inherited constraints; a child introduces context-specific assertions or additional restrictions. The tree is a logical control structure, not the object composition tree or the knowledge differential tree.

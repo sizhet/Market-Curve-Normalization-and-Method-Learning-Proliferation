@@ -177,6 +177,8 @@ Heterogeneous rules may require more than two children. A bounded-arity matcher 
 
 Greedy merge order can influence the result. It is therefore important to compare left-to-right merging, priority-based merging, alternative tie-breaking and bounded competing hypotheses. No global optimality claim is made.
 
+Anchor-centered slicing is compatible with bottom-up construction. Elementary intervals remain the evidence substrate; candidate Peak, Valley and Cliff CCCs are composed over qualified supports that preserve their internal transitions. Inflection-centered objects may refine these supports. Remaining filler structures may be merged or compressed subject to whole-support compatibility and protected-anchor constraints. Overlapping candidates require explicit resolution or separate interpretations; an anchor is not necessarily a cut boundary.
+
 ## 8. Complexity and computational boundaries
 
 For n elementary objects, a single binary assembly tree contains at most n-1 accepted merges. Under constant-time summary qualification, bounded neighbor updates, a priority queue, and no unbounded reconsideration, the basic adjacent-merge implementation can run in O(n log n) time and O(n) structural storage. A simple restricted linear scan may be cheaper for fixed rules.

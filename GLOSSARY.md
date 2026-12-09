@@ -46,6 +46,14 @@ Where a definition conflicts with an operational contract, the relevant specific
 
 | Term | Repository-local meaning and boundary |
 |---|---|
+| Anchor-centered CCC | Structural object preserving a landmark or transition and its qualified surrounding support; the anchor is not automatically a slicing boundary. |
+| Peak / Valley / Cliff CCC | First-tier growing structural word families capturing rising-to-falling, falling-to-rising and significant rapid transitions, respectively. |
+| Inflection CCC | Finer-grained candidate object centered on a change in concavity; requires qualified evidence. |
+| Filler CCC | Compact representation of remaining non-anchor support, with declared preservation and drill-down contracts. |
+| CCC-Encoding Word | Data-backed structural occurrence with a compact symbolic search view and versioned references to its computational content. |
+| Head Search Expression | Coarse-grained projection of a structural sentence for candidate localization; not proof of equivalence. |
+| Scoring / Decision Plugin | Versioned computational method invoking selected word attributes, structures or evidence under a declared perspective and contract. |
+| Bidirectional traceability | Upstream evidence and generation localization plus downstream recorded dependency tracking; not lossless inversion of a symbol. |
 | Structural Intelligence (SI) | Research approach that makes structural objects, relations, methods, controls and their evolution explicit and computable. |
 | CCC | Generalized structural object used to express and organize commonality, differences and scoped structural knowledge. A CCC record may be a candidate or space-holder; its existence does not establish validated commonality. |
 | Elementary CCC | Minimum declared structural granularity under a task, perspective and resolution contract; not necessarily a universal indivisible atom. |

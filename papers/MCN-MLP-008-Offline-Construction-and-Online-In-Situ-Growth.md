@@ -86,6 +86,8 @@ Two-Ways CCC contributes positive tests of commonality and negative tests of dis
 
 The gate is a proposed Boolean contract; individual tests may use calibrated scores and uncertainty intervals. Missing mandatory evidence produces an unresolved result, not an automatic pass.
 
+Online anchor-centered words may initially be provisional because their right-side context is incomplete. Subsequent observations may confirm, revise, extend or invalidate Peak, Valley, Cliff or Inflection candidates and their support. Filler compression and head expressions may also require revision. Preserve occurrence time separately from confirmation availability, and propagate qualified deltas to affected sentences, indexes, plugin results and method associations. A retrospective anchor must not be represented as known at its occurrence time.
+
 ## 6. Bottom-up delta propagation
 
 A local change can affect ancestors, indexes and cross-plane consumers. Updating only the immediate node is insufficient when derived summaries become stale.

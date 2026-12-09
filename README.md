@@ -252,6 +252,13 @@ Planned initial release: v0.1.0. DOI assignment and release publication are pend
 
 ---
 
+## 📚 DBM-SI Series Navigation
+
+See:\
+[./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md](./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md)
+
+---
+
 **From learning methods to learning how methods generate and reinforce further method learning.**
 
 MCN-MLP is an open research program, not a claim of completed general intelligence. Its purpose is to make the path from structural computation to growing method intelligence explicit, testable and available for collective learning relay.

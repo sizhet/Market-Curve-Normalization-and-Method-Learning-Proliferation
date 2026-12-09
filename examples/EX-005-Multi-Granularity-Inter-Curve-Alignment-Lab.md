@@ -293,4 +293,4 @@ These are candidate triggers under SPEC-012, not automatically admitted problems
 
 **Align comparable supports rather than forcing identical trees; qualify commonality at the granularity required by the task; preserve local agreement and meaningful residuals as distinct intelligence.**
 
-This lab establishes a small reproducible numerical example, not a production family-learning system, learned alignment formula, or trading strategy. Repository links are planned relative paths and require release-time verification.
+This lab establishes a small reproducible numerical example, not a production family-learning system, learned alignment formula, or trading strategy. 

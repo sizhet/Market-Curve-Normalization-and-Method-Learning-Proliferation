@@ -248,7 +248,7 @@ Only the finite demonstration in Stage 1 is supplied here. The remaining stages 
 
 Connect this extension to [EXT-006](EXT-006-Method-Learning-Proliferation-and-Branching-Process-Analogy.md), [EXT-007](EXT-007-Implicit-Meta-Methods-and-LLM-Language-Scaling.md), [EXT-008](EXT-008-Bidirectional-Distillation-of-Proliferation-Intelligence.md), [EXT-009](EXT-009-Human-AI-Collective-Method-Learning-Proliferation.md), and [SPEC-012](../specs/SPEC-012-Method-Learning-Trigger-Graph-and-Proliferation-Protocol.md). DGML-IFL, MET, RDI, IBMT and LMSI provide complementary research directions.
 
-Relevant established literature includes meta-learning (Finn, Abbeel and Levine, 2017, *Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks*), continual learning (Parisi et al., 2019, *Continual Lifelong Learning with Neural Networks: A Review*), and branching processes (Harris, 1963, *The Theory of Branching Processes*). These are background reading suggestions, not a comprehensive or independently verified literature review. Scientific priority and novelty require further review. Repository-relative references are planned release paths.
+Relevant established literature includes meta-learning (Finn, Abbeel and Levine, 2017, *Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks*), continual learning (Parisi et al., 2019, *Continual Lifelong Learning with Neural Networks: A Review*), and branching processes (Harris, 1963, *The Theory of Branching Processes*). These are background reading suggestions, not a comprehensive or independently verified literature review. Scientific priority and novelty require further review. 
 
 ## 17. Conclusion
 

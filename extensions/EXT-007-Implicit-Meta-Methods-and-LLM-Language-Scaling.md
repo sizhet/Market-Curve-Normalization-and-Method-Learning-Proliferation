@@ -308,7 +308,7 @@ The analogy to recursive self-improvement or ASI is a research motivation only. 
 
 Related research programs include LMSI (language-mediated structural intelligence), MET and DGML-IFL (method evolution and growing method learning), IBMT (imitation-based transfer), GRMI (growing rule and method intelligence), CICWE (CCC and word encoding), RDI (residual localization), TCI (trajectory channels) and MI-SESI (market informetrics). These links indicate conceptual relay opportunities, not validated cross-repository implementations.
 
-Internal reading: [SPEC-012](../specs/SPEC-012-Method-Learning-Trigger-Graph-and-Proliferation-Protocol.md), [EX-013](../examples/EX-013-LLM-Implicit-Proliferation-Lab.md), [EXT-006](EXT-006-Method-Learning-Proliferation-and-Branching-Process-Analogy.md), [EXT-008](EXT-008-Bidirectional-Distillation-of-Proliferation-Intelligence.md). Relative links are planned repository paths and require release-time verification.
+Internal reading: [SPEC-012](../specs/SPEC-012-Method-Learning-Trigger-Graph-and-Proliferation-Protocol.md), [EX-013](../examples/EX-013-LLM-Implicit-Proliferation-Lab.md), [EXT-006](EXT-006-Method-Learning-Proliferation-and-Branching-Process-Analogy.md), [EXT-008](EXT-008-Bidirectional-Distillation-of-Proliferation-Intelligence.md). 
 
 Background reading directions include empirical neural scaling laws, in-context learning, program synthesis, meta-learning, retrieval-augmented generation, tool-using agents and continual learning. This extension does not claim a comprehensive literature review or priority over those fields.
 

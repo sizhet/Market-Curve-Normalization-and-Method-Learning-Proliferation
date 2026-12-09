@@ -275,7 +275,7 @@ How can a system discover an obligation for which it has no existing vocabulary?
 
 These questions remain open. A useful relay contribution should provide a concrete task contract, reproducible evidence, competing explanations, a bounded completion proposal, independent tests, and explicit limitations. Negative results and unresolved cases are valuable research assets.
 
-Related repository documents: [Internal RDI specification](../specs/SPEC-010-Internal-RDI-and-Diagnostic-Evidence-Protocol.md), [Localized evolution specification](../specs/SPEC-011-Localized-Method-Evolution-and-Branching-Protocol.md), [Proliferation protocol](../specs/SPEC-012-Method-Learning-Trigger-Graph-and-Proliferation-Protocol.md), [Internal RDI extension](EXT-004-RDI-as-a-General-Intelligence-System-Diagnostic-Mechanism.md), and [Integrated lab](../examples/EX-014-Integrated-Market-Curve-Intelligence-Lab.md). Relative links are planned repository paths and require release-time verification.
+Related repository documents: [Internal RDI specification](../specs/SPEC-010-Internal-RDI-and-Diagnostic-Evidence-Protocol.md), [Localized evolution specification](../specs/SPEC-011-Localized-Method-Evolution-and-Branching-Protocol.md), [Proliferation protocol](../specs/SPEC-012-Method-Learning-Trigger-Graph-and-Proliferation-Protocol.md), [Internal RDI extension](EXT-004-RDI-as-a-General-Intelligence-System-Diagnostic-Mechanism.md), and [Integrated lab](../examples/EX-014-Integrated-Market-Curve-Intelligence-Lab.md). 
 
 ## 17. Conclusion
 

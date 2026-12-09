@@ -69,7 +69,7 @@ The research includes a retrospective human–AI case record and prospective con
 
 The planned release inventory comprises 96 files, including the release documentation and license:
 
-| Asset group | Planned count | Purpose |
+| Asset group | Count | Purpose |
 | --- | ---: | --- |
 | Papers | 18 | Research foundations and architecture |
 | Specifications | 12 | Data models, interfaces, qualification and evolution contracts |

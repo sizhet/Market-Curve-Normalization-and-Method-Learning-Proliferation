@@ -214,8 +214,6 @@ Open residuals include incomplete dependency graphs, interacting faults, diagnos
 - [Method Learning Proliferation Lab](../examples/EX-012-Method-Learning-Proliferation-Lab.md)
 - [Residual and Directional Intelligence](https://github.com/sizhet/Residual-and-Directional-Intelligence)
 
-Repository-relative links follow the planned release structure and require release-time verification. External repository contents have not been independently reviewed for this extension.
-
 ## Conclusion
 
 Internal RDI proposes an evidence-governed bridge between computation and the evolution of the intelligence that performs computation. Its value lies not in labeling every discrepancy a defect, but in identifying what is missing, deciding what evidence is needed next, and preserving qualified intelligence while enabling justified change.

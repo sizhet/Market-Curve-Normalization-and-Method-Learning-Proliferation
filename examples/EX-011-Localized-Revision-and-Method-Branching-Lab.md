@@ -287,6 +287,6 @@ Residuals may motivate new learning problems: anchor-selection repair, branch ap
 - [Internal RDI lab](EX-010-Internal-RDI-Fault-Localization-Lab.md)
 - [Method learning proliferation lab](EX-012-Method-Learning-Proliferation-Lab.md)
 
-The fixed tolerance, synthetic labels, branch constructor, dependency graph and scope guard are explicit design choices. The implementation does not discover arbitrary methods, infer causal explanations from observational market data, or establish trading profitability. Relative repository links are planned integration targets.
+The fixed tolerance, synthetic labels, branch constructor, dependency graph and scope guard are explicit design choices. The implementation does not discover arbitrary methods, infer causal explanations from observational market data, or establish trading profitability. 
 
 **Preserve qualified intelligence, revise demonstrated defects, branch when applicability diverges, and expand the computation whenever local evidence is insufficient.**

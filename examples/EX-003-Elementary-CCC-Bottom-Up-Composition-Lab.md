@@ -288,6 +288,4 @@ These are candidate triggers, not admitted learning problems or acquired methods
 - [SPEC-005 — Multi-granularity index](../specs/SPEC-005-Multi-Granularity-Tree-and-Variable-Size-Block-Index.md)
 - [EX-004 — Homogeneous and heterogeneous composition](EX-004-Homogeneous-and-Heterogeneous-Composition-Lab.md)
 
-Repository links are planned relative paths. The next lab will compare composition policies and qualify their applicability more explicitly. No real-market performance, trading benefit, autonomous method discovery, or superiority over conventional segmentation has been demonstrated here.
-
 **Compose from qualified elementary evidence, preserve the transitions that resist merging, and make every higher-level representation accountable to its underlying support.**

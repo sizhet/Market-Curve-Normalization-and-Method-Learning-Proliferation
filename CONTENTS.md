@@ -10,7 +10,7 @@ This inventory describes the intended release layout, not a claim that every ass
 
 ## 1. Inventory summary
 
-| Asset class | Planned count | Purpose |
+| Asset class | Count | Purpose |
 |---|---:|---|
 | Papers | 18 | Research foundations and architecture |
 | Specifications | 12 | Computational contracts |
@@ -21,24 +21,26 @@ This inventory describes the intended release layout, not a claim that every ass
 | Root files | 14 | Navigation and release metadata |
 | Implementation / relay guides | 2 | Engineering and participation |
 | Total | 96 | Intended release inventory |
-The 62 core Markdown research assets are present in the working directory. Figure paths and remaining root/support files describe the planned layout; their final presence must be checked at release.
+
+The 62 core Markdown research assets are present in the working directory. 
+
 ## 2. Root documents
 | File | Purpose | Status in current working directory |
 |---|---|---|
 | [README.md](README.md) | Research overview and entry point | Present |
 | [START-HERE.md](START-HERE.md) | Reader-oriented learning paths | Present |
 | [CONTENTS.md](CONTENTS.md) | Canonical asset inventory | Present |
-| [GLOSSARY.md](GLOSSARY.md) | Terminology and semantic boundaries | Planned |
-| [FIGURE-INDEX.md](FIGURE-INDEX.md) | Illustration index and placement guide | Planned |
-| [FUTURE-DIRECTIONS.md](FUTURE-DIRECTIONS.md) | Future research directions | Planned |
-| [RELAY-INVITATION.md](RELAY-INVITATION.md) | Collective learning participation | Planned |
-| [CHANGELOG.md](CHANGELOG.md) | Version history | Planned |
-| [CITATION.cff](CITATION.cff) | Citation metadata | Planned |
-| [LICENSE](LICENSE) | License terms (copy approved local license) | Planned |
-| [zenodo.json](.zenodo.json) | Zenodo metadata; rename to .zenodo.json for repository integration if required | Planned |
-| [GitHub-Release-Notes-v0.1.0.md](GitHub-Release-Notes-v0.1.0.md) | Release summary | Planned |
-| [ResearchGate-Description.txt](ResearchGate-Description.txt) | ResearchGate description | Planned |
-| [MCN-MLP-v0.1.0-ResearchGate-Overview.pdf](MCN-MLP-v0.1.0-ResearchGate-Overview.pdf) | ResearchGate overview poster | Planned |
+| [GLOSSARY.md](GLOSSARY.md) | Terminology and semantic boundaries | Present |
+| [FIGURE-INDEX.md](FIGURE-INDEX.md) | Illustration index and placement guide | Present |
+| [FUTURE-DIRECTIONS.md](FUTURE-DIRECTIONS.md) | Future research directions | Present |
+| [RELAY-INVITATION.md](RELAY-INVITATION.md) | Collective learning participation | Present |
+| [CHANGELOG.md](CHANGELOG.md) | Version history | Present |
+| [CITATION.cff](CITATION.cff) | Citation metadata | Present |
+| [LICENSE](LICENSE) | License terms (copy approved local license) | Present |
+| [zenodo.json](.zenodo.json) | Zenodo metadata; rename to .zenodo.json for repository integration if required | Present |
+| [GitHub-Release-Notes-v0.1.0.md](GitHub-Release-Notes-v0.1.0.md) | Release summary | Present |
+| [ResearchGate-Description.txt](ResearchGate-Description.txt) | ResearchGate description | Present |
+| [MCN-MLP-v0.1.0-ResearchGate-Overview.pdf](MCN-MLP-v0.1.0-ResearchGate-Overview.pdf) | ResearchGate overview poster | Present |
 ## 3. Papers (18)
 | Asset | Subject |
 |---|---|

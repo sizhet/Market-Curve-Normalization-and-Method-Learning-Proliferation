@@ -285,4 +285,4 @@ The next problems are to learn trigger admission policies, discover diagnostic m
 
 **Let qualified evidence generate new learning problems, let independent qualification turn solutions into reusable intelligence, and measure whether reuse improves subsequent learning rather than merely multiplying complexity.**
 
-All fixtures, rules and labels are manually designed. No real market generalization, autonomous discovery, durable CDE publication, or general learning reinforcement is established. Relative repository links are planned and require release-time verification.
+All fixtures, rules and labels are manually designed. No real market generalization, autonomous discovery, durable CDE publication, or general learning reinforcement is established. 

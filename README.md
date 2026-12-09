@@ -103,7 +103,7 @@ The retrospective [human–AI research case](research/HUMAN-AI-RESEARCH-CASE-REC
 
 ## 8. Repository organization
 
-The planned v0.1.0 repository contains 18 papers, 12 specifications, 14 examples, 10 extensions, 8 research records and 18 figures, together with root navigation, release metadata and implementation/relay entry points.
+The v0.1.0 repository contains 18 papers, 12 specifications, 14 examples, 10 extensions, 8 research records and 18 figures, together with root navigation, release metadata and implementation/relay entry points.
 
 ```text
 Market-Curve-Normalization-and-Method-Learning-Proliferation/
@@ -248,7 +248,7 @@ Start with [Open Residuals and Relay](research/OPEN-RESIDUALS-AND-RELAY.md). Pre
 
 Repository: https://github.com/sizhet/Market-Curve-Normalization-and-Method-Learning-Proliferation
 
-Planned initial release: v0.1.0. DOI assignment and release publication are pending confirmation. Use the repository's final `CITATION.cff` and published archival record when available; no DOI is invented here. The repository's `LICENSE` file governs reuse once supplied by the maintainer.
+Initial release: v0.1.0. DOI assignment and release publication are pending confirmation. Use the repository's final `CITATION.cff` and published archival record when available; no DOI is invented here. The repository's `LICENSE` file governs reuse once supplied by the maintainer.
 
 ---
 

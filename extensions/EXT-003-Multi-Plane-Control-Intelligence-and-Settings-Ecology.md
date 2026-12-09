@@ -252,6 +252,4 @@ MI-SESI may consume qualified normalization and dispatch controls; TCI may use c
 - [Control Closure Lab](../examples/EX-009-Control-Closure-and-Search-Space-Reduction-Lab.md)
 - [Proliferation Protocol](../specs/SPEC-012-Method-Learning-Trigger-Graph-and-Proliferation-Protocol.md)
 
-These relative links target the planned repository layout and require release-time verification. The reference experiment is finite and deterministic; the broader ecology, persistent transactions, autonomous method discovery and comparative reinforcement remain research proposals.
-
 > Organize settings as qualified control intelligence, preserve their authority and applicability, and learn the methods that govern their selection and evolution without allowing control to qualify itself.

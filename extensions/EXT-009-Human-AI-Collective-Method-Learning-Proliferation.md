@@ -245,7 +245,7 @@ Progression requires evidence at each stage. A successful protocol demonstration
 
 ![LLM–SI integrated growing intelligence architecture](../figures/Fig-018-LLM-SI-Integrated-Growing-Intelligence-Architecture.png)
 
-Internal links (planned repository paths):
+Internal links:
 
 - [Endogenous proliferation](../papers/MCN-MLP-015-Endogenous-Method-Learning-Proliferation.md)
 - [Trigger graph protocol](../specs/SPEC-012-Method-Learning-Trigger-Graph-and-Proliferation-Protocol.md)

@@ -252,8 +252,6 @@ Extend to multi-scope inheritance, cyclic dependencies with bounded evaluation, 
 - [SPEC-012 — Method Learning Trigger Graph](../specs/SPEC-012-Method-Learning-Trigger-Graph-and-Proliferation-Protocol.md)
 - [EX-010 — Internal RDI Fault Localization](EX-010-Internal-RDI-Fault-Localization-Lab.md)
 
-Relative links follow the planned repository structure and require release-time verification.
-
 ## 16. Engineering principle
 
 > Reduce search through qualified control intelligence, preserve every feasible solution under the declared contracts, and learn when closure itself is worth computing.

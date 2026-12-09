@@ -61,7 +61,7 @@ No post-v0.1.0 changes are recorded yet. Future entries should distinguish propo
 - Eight proposed research relay packages (RP-MCN-001–008) and a staged MVP validation roadmap (S0–S8).
 - A retrospective human–AI research case record, explicitly distinguished from a controlled comparative study.
 - Repository orientation, glossary, contents, figure index, future directions, relay invitation, citation metadata, release notes and ResearchGate overview materials.
-- Planned inventory of 18 canonical figures and implementation/relay entry documents; final packaging is subject to release review.
+- Inventory of 18 canonical figures and implementation/relay entry documents; final packaging is subject to release review.
 
 ### Evidence and validation status
 
@@ -106,7 +106,7 @@ Suggested categories are Added, Changed, Deprecated, Removed, Fixed, Security, a
 ## Related release documents
 
 - [README](README.md) — research overview and scope.
-- [CONTENTS](CONTENTS.md) — planned repository inventory.
+- [CONTENTS](CONTENTS.md) — repository inventory.
 - [GitHub Release Notes v0.1.0](GitHub-Release-Notes-v0.1.0.md) — public release narrative.
 - [CITATION.cff](CITATION.cff) — citation metadata.
 - [FUTURE-DIRECTIONS](FUTURE-DIRECTIONS.md) — prospective research directions.

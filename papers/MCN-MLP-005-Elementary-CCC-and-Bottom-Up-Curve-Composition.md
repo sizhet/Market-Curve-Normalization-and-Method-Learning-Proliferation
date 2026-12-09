@@ -76,7 +76,7 @@ Define a common interface for elementary and composite CCC objects. A composite 
 
 A candidate operation is
 
-$$\operatorname{Compose}(A,B;M,C)\rightarrow (D,R,E),$$
+$$\mathrm{Compose}(A,B;M,C)\rightarrow (D,R,E),$$
 
 where $M$ is a method, $C$ is a control profile, $D$ is the proposed composite, $R$ is its residual record, and $E$ is qualification evidence. Rejection is an explicit outcome; the original objects remain available.
 

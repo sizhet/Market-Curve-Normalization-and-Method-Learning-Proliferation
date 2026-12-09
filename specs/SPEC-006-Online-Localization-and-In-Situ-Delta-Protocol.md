@@ -85,7 +85,7 @@ The system MUST account for transformation dependencies before restricting the s
 
 The initial affected set W includes changed evidence, invalidated derived values, adjacent links, and applicable method/control dependencies. With dependency edges directed from prerequisite to dependent, a conservative impact set is
 
-$$A(W)=W\cup\operatorname{Reachable}_G(W).$$
+$$A(W)=W\cup\mathrm{Reachable}_G(W).$$
 
 The graph MUST include cross-plane dependencies, not just tree ancestry. Unknown dependencies require conservative expansion or a blocked update. Candidate retrieval may use approximate encodings, but mandatory impact discovery MUST use complete dependency information or a conservative fallback.
 

@@ -47,7 +47,7 @@ Every candidate operation MUST declare its purpose, perspective, applicable meth
 
 For an ordered collection $G=(C_1,\ldots,C_k)$, define
 
-$$\operatorname{Merge}(G;M,K)\rightarrow(C^*,Q,R),$$
+$$\mathrm{Merge}(G;M,K)\rightarrow(C^*,Q,R),$$
 
 where $M$ is a representation construction method, $K$ a control contract, $Q$ a qualification record and $R$ residual evidence. The result is a candidate until qualification and commit succeed.
 
@@ -81,7 +81,7 @@ This example also exposes order dependence: merging the left pair first and merg
 
 Define
 
-$$\operatorname{Compose}(G,L;M_c,K_c)\rightarrow(C^{\mathrm{comp}},Q_c,R_c).$$
+$$\mathrm{Compose}(G,L;M_c,K_c)\rightarrow(C^{\mathrm{comp}},Q_c,R_c).$$
 
 Here $L$ contains typed relations among children, $M_c$ constructs the composite representation, and $K_c$ qualifies the relations and aggregate support. The output retains an ordered structural sentence and MAY expose aggregate features such as total duration, net displacement and transition counts.
 

@@ -73,7 +73,7 @@ Localization identifies where investigation should proceed. It does not by itsel
 
 For a versioned dependency graph $G=(V,E_G)$, define an edge $u\to v$ to mean that $v$ depends on $u$. Given a proposed changed set $W$, a conservative affected set is
 
-$$I(W)=W\cup\operatorname{Reachable}_G(W).$$
+$$I(W)=W\cup\mathrm{Reachable}_G(W).$$
 
 This set is an upper bound on potential impact only if relevant dependencies have been recorded. Semantic compatibility certificates may justify stopping propagation at particular boundaries. Unknown dependencies, cycles, and cross-plane invariants require conservative handling, including expansion of the affected set when necessary.
 
@@ -103,7 +103,7 @@ $$\delta=(v,W,P,Q,D,U),$$
 
 where $v$ is the base version, $W$ the write set, $P$ preconditions, $Q$ postconditions, $D$ dependency information and $U$ undo or restoration information.
 
-Candidate execution produces a sandbox state $S'=\operatorname{Apply}(S_v,\delta)$. Qualification precedes promotion. A rejected candidate must not alter active dispatch. A committed Delta should support restoration of the prior logical state through an inverse operation or a retained snapshot.
+Candidate execution produces a sandbox state $S'=\mathrm{Apply}(S_v,\delta)$. Qualification precedes promotion. A rejected candidate must not alter active dispatch. A committed Delta should support restoration of the prior logical state through an inverse operation or a retained snapshot.
 
 Reversibility is scoped. Restoring a state does not reverse external market transactions, elapsed time, consumed compute resources, or irreversible external actions. The MVP therefore operates on recorded observations and sandbox computations, not live trading execution.
 

@@ -16,7 +16,7 @@ The preceding papers establish elementary CCCs, homogeneous merge, heterogeneous
 
 Let an observation stream be $o_1,o_2,\ldots$ and let $S_t$ denote the committed structural state after processing the observations available at time $t$. The objective is not simply to compute a new tree, but to find a qualified transition
 
-$$S_{t+1}=\operatorname{Commit}(S_t,\Delta_t),$$
+$$S_{t+1}=\mathrm{Commit}(S_t,\Delta_t),$$
 
 where the delta identifies the affected structures, dependencies, evidence and method versions. A full rebuild remains a valid fallback and reference baseline.
 

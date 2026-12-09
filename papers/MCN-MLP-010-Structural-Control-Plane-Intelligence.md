@@ -99,7 +99,7 @@ This is a control hierarchy, not a replacement for the curve differential tree o
 Let $K_0,\ldots,K_d$ be the applicable inheritance path for context $z$. The effective control is
 
 $$
-K_{eff}=\operatorname{Resolve}(K_0,\ldots,K_d,z).
+K_{eff}=\mathrm{Resolve}(K_0,\ldots,K_d,z).
 $$
 
 Resolution includes type checking, scope checking, permitted overrides and constraint evaluation. It is not a simple dictionary overwrite. A child may narrow an inherited applicability domain, add a constraint or override a designated default; it cannot weaken a non-overridable safety or evidence requirement. Conflicting constraints produce an explicit unresolved result, not an arbitrary winner.

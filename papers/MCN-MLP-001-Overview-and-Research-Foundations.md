@@ -139,7 +139,7 @@ Two composition classes must be distinguished:
 A candidate primitive is
 
 $$
-\operatorname{Compose}(A,B;M,P)=(C,R,E),
+\mathrm{Compose}(A,B;M,P)=(C,R,E),
 $$
 
 where $C$ is a candidate composite CCC, $R$ is its residual and $E$ is qualification evidence. A qualified composite can participate in further composition. This is representational closure, not a guarantee that every pair is composable.

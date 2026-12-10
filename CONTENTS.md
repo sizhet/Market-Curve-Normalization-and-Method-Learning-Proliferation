@@ -40,7 +40,7 @@ The canonical research manifest comprises 96 core release assets. The repository
 | [zenodo.json](.zenodo.json) | Zenodo metadata; rename to .zenodo.json for repository integration if required | Present |
 | [GitHub-Release-Notes-v0.1.0.md](GitHub-Release-Notes-v0.1.0.md) | Release summary | Present |
 | [ResearchGate-Description.txt](ResearchGate-Description.txt) | ResearchGate description | Present |
-| [MCN-MLP-v0.1.0-ResearchGate-Overview.pdf](MCN-MLP-v0.1.0-ResearchGate-Overview.pdf) | ResearchGate overview poster | Present |
+| [MCN-MLP-v0.1.0-ResearchGate-Overview.pdf](working_notes/MCN-MLP-v0.1.0-ResearchGate-Overview.pdf) | ResearchGate overview poster | Present |
 ## 3. Papers (18)
 | Asset | Subject |
 |---|---|

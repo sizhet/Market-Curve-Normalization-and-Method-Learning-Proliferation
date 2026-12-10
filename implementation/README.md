@@ -172,6 +172,10 @@ Implement a minimal vertical slice using the synthetic A/B/C curves in SPEC-002.
 
 Expected checks: preserve original anchors and durations; recover declared representations; distinguish A/B alignment from C residual; keep C unresolved or candidate rather than automatically promoting a new family. Add the whole-support slope counterexample [1,1.2,1.4] at tolerance .25, then an append/revision replay. These are authored finite fixtures, not empirical market results.
 
+The initial structural-word sprint should include first-tier P/V/C candidate extraction, qualified support selection, optional inflection refinement, filler compression, versioned word references and coarse-head retrieval. A simple deterministic plugin registry should support evidence-backed similarity and decision calls with recorded dependencies. Keep the original elementary evidence and compare against fixed-window and extrema-boundary baselines before claiming any advantage.
+
+The initial sprint should also retain multiple anchor-assisted Y-framing candidates over the shared observation substrate. Begin with a bounded set of affine framing methods, support lazy plugin-driven transformation, and record comparative qualification evidence before introducing learned framing-method dispatch. All online reference values must respect the declared knowledge-time cutoff.
+
 ## 13. Reference labs and test strategy
 
 - [EX-001-Synthetic-Seed-Pattern-Normalization-Lab](../examples/EX-001-Synthetic-Seed-Pattern-Normalization-Lab.md)

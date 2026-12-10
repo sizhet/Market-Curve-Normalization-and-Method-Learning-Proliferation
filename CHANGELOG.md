@@ -14,6 +14,8 @@ No post-v0.1.0 changes are recorded yet. Future entries should distinguish propo
 
 **Release type:** Specification-first research release with synthetic reference experiments. Not a production trading system or a validated autonomous learning system.
 
+**DOI:** 10.5281/zenodo.25031541
+
 ### Added
 
 #### Research foundations and structural computation

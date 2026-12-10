@@ -258,6 +258,8 @@ Repository: https://github.com/sizhet/Market-Curve-Normalization-and-Method-Lear
 
 Initial release: v0.1.0. DOI assignment and release publication are pending confirmation. Use the repository's final `CITATION.cff` and published archival record when available; no DOI is invented here. The repository is distributed under the Apache License 2.0, as specified in the [LICENSE](LICENSE) file.
 
+DOI: 10.5281/zenodo.25031541
+
 ---
 
 ## 📚 DBM-SI Series Navigation

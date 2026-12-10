@@ -23,3 +23,5 @@ The project invites collective research relay through reproducible experiments, 
 Keywords: Structural Intelligence; Market Curve Normalization; CCC Encoding; Bottom-Up Structural Composition; Multi-Granularity Learning; Differential Trees; Online In-Situ Growth; Control CCC; Control Closure; Residual and Directional Intelligence; Method Learning; Endogenous Method Learning Proliferation; Learning Capability Reinforcement; LLM–SI Integration; Language Scaling; Collective Learning Relay.
 
 Repository: https://github.com/sizhet/Market-Curve-Normalization-and-Method-Learning-Proliferation
+
+DOI: 10.5281/zenodo.25031541

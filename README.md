@@ -256,7 +256,7 @@ Start with [Open Residuals and Relay](research/OPEN-RESIDUALS-AND-RELAY.md). Pre
 
 Repository: https://github.com/sizhet/Market-Curve-Normalization-and-Method-Learning-Proliferation
 
-Initial release: v0.1.0. DOI assignment and release publication are pending confirmation. Use the repository's final `CITATION.cff` and published archival record when available; no DOI is invented here. The repository's `LICENSE` file governs reuse once supplied by the maintainer.
+Initial release: v0.1.0. DOI assignment and release publication are pending confirmation. Use the repository's final `CITATION.cff` and published archival record when available; no DOI is invented here. The repository is distributed under the Apache License 2.0, as specified in the [LICENSE](LICENSE) file.
 
 ---
 

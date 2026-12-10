@@ -18,6 +18,8 @@ The central research proposition is:
 
 This initial release establishes the architecture, contracts, synthetic reference experiments, research hypotheses, and open relay interfaces needed to investigate that proposition. It does not claim autonomous recursive intelligence improvement.
 
+The initial release also incorporates anchor-centered Peak, Valley and Cliff CCC families, non-uniform filler compression, multi-granularity Head Search Expressions, data-backed CCC words, plugin-driven structural computation and bidirectional traceability. Multiple anchor-assisted Y-framing methods may coexist as companion computational perspectives, providing a practical research entry point for comparative qualification and growing normalization method dispatch. These additions are specification-first engineering proposals and remain subject to MVP validation.
+
 ## 1. Structural computation and normalization
 
 - Joint learning of CCC curve representations and their generation methods, with separate versioning and qualification of each.
@@ -67,7 +69,7 @@ The research includes a retrospective human–AI case record and prospective con
 
 ## 5. Research assets
 
-The release inventory comprises 96 files, including the release documentation and license:
+The canonical release inventory comprises 96 core research assets, including the release documentation and license. The repository also contains supplementary repository-management and DBM-SI series reference files.
 
 | Asset group | Count | Purpose |
 | --- | ---: | --- |

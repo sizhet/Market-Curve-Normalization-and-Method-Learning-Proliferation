@@ -20,9 +20,9 @@ This inventory describes the intended release layout, not a claim that every ass
 | Figures | 18 | Conceptual illustrations |
 | Root files | 14 | Navigation and release metadata |
 | Implementation / relay guides | 2 | Engineering and participation |
-| Total | 96 | Intended release inventory |
+| Total | 99 | Intended release inventory |
 
-The 62 core Markdown research assets are present in the working directory. 
+The canonical research manifest comprises 96 core release assets. The repository additionally includes `.gitignore` and two DBM-SI series reference documents under `research/DBM-SI-Series-of-gitHub-Repositories/`, bringing the current repository inventory to 99 files. These supplementary files do not change the canonical MCN-MLP research asset counts.
 
 ## 2. Root documents
 | File | Purpose | Status in current working directory |
